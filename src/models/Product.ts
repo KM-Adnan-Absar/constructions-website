@@ -18,7 +18,10 @@ const ProductSchema = new mongoose.Schema(
       type: Number,
       required: true,
     },
-
+    brochure: {
+  type: String,
+  default: null,
+},
     heroTitle: String,
     heroSubTitle: String,
     heroImage: String,
